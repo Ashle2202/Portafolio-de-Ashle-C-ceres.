@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio de Julieth</title>
+    <link rel="stylesheet" href="css/estilo.css">
+
+    <style>
+        /* --- Estilos globales --- */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .container {
+            width: 70%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 80px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #007bff;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        header img {
+            height: 30px;
+            width: 30px;
+            margin-right: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            margin: 0 15px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffeb3b;
+        }
+
+        /* --- Sección Sobre mí --- */
+        #sobre-mi {
+            padding: 40px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+            margin: 20px 0;
+        }
+
+        #sobre-mi h3 {
+            font-size: 28px;
+            color: #007bff;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        #sobre-mi p {
+            font-size: 18px;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        #sobre-mi p:last-child {
+            margin-bottom: 0;
+        }
+
+        #sobre-mi p a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        #sobre-mi p a:hover {
+            color: #ffeb3b;
+        }
+
+        /* --- Botón y galería de imágenes --- */
+        .toggle-label {
+            display: block;
+            background: #007bff;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .hidden-info {
+            display: none;
+            margin-top: 20px;
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .image-item {
+            text-align: center;
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .image-item img {
+            width: 100%;
+            max-width: 200px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .image-item p {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #333;
+            text-align: justify;
+        }
+
+        @media (max-width: 768px) {
+            .image-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .image-grid {
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #007bff;
+            color: white;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        .image-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.image-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.image-row img {
+    width:400px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.image-row p {
+    font-size: 16px;
+    color: #222; /* Más oscuro como pediste */
+    margin: 0;
+    text-align: justify;
+}
+
+ .image-row {
+    display: flex;
+    gap: 20px; /* espacio entre imagen y texto */
+    align-items: flex-start;
+  }
+
+  .image-row img {
+    max-width: 45%; /* la imagen ocupa menos de la mitad */
+    height: auto;
+    object-fit: contain;
+  }
+
+  .texto-dos-columnas {
+    max-width: 50%;
+    columns: 2;
+    column-gap: 20px;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+  }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <img src="https://github.com/Ashle2202/Hoja-de-Vida-Ashle./blob/main/user-crown.png?raw=true" alt="">
+                <span>Julieth</span>
+            </div>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="proyectos.html">Proyectos</a>
+                <a href="sobre_mi.html">Sobre mí</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </header>
+
+        <section id="sobre-mi">
+            <h3>Ejercicios De Photoshop</h3>
+            <p>Soy Julieth, una persona apasionada por la creatividad, la organización y la innovación. 
+                Me encanta explorar nuevas ideas y ponerlas en práctica, especialmente en el mundo del diseño y producción de imágenes. 
+            </p>
+
+            <button id="toggle-button" class="toggle-label">Presiona aquí para conocer un poco de mi trabajo</button>
+
+  <div class="image-row">
+    <img src="https://github.com/Ashle2202/Portafolio-de-Ashle-C-ceres/blob/main/Portafolio/Letras%20de%20Fuego.jpg?raw=true" alt="Imagen 1">
+    <div class="texto-dos-columnas">
+      🔥 Cómo hacer letras de FUEGO en Photoshop <br> <br>
+      1. Crear nuevo proyecto <br>
+      Ve a Archivo > Nuevo <br>
+      Tamaño sugerido: 1920x1080 px <br>
+      Fondo: negro (para que resalte el fuego) <br><br>
+
+      2. Escribir el texto <br>
+      Herramienta Texto (T) <br>
+      Escribe tu palabra (ej. “FUEGO”) <br>
+      Fuente recomendada: Impact, Bebas Neue, Anton, etc. <br>
+      Color del texto: blanco o naranja claro <br><br>
+
+      3. Aplicar efectos (Opciones de fusión) <br>
+      Haz clic derecho en la capa de texto > Opciones de fusión <br><br>
+
+      🔸 Resplandor exterior (Outer Glow) <br>
+      Color: naranja, rojo o amarillo <br>
+      Tamaño: 30–60 px <br>
+      Modo: Trama (Screen) <br><br>
+
+      🔸 Resplandor interior (Inner Glow) <br>
+      Color: rojo oscuro <br>
+      Tamaño: 10–20 px <br><br>
+
+      🔸 Superposición de degradado (Gradient Overlay) <br>
+      Colores: negro > rojo > naranja > amarillo <br>
+      Ángulo: 90° <br>
+      Modo: Superponer o Normal <br><br>
+
+      🔸 Bisel y relieve (Bevel & Emboss) <br>
+      Técnica: Cincel duro (Chisel Hard) <br>
+      Profundidad: 300% <br>
+      Tamaño: 5–10 px <br>
+      Dirección: Arriba <br><br>
+
+      4. Simular fuego real (opcional) <br>
+      Duplica el texto (Ctrl + J) <br>
+      Clic derecho > Rasterizar texto <br>
+      Ve a Filtro > Licuar (Liquify) y mueve hacia arriba para simular llamas <br>
+      Luego: Filtro > Desenfocar > Desenfoque gaussiano (2–5 px) <br>
+      Puedes añadir una imagen de fuego y usar Máscara de recorte (Alt + clic entre capas) <br><br>
+
+      5. Guardar el diseño <br>
+      Para seguir editando: Archivo > Guardar como > PSD <br>
+      Para exportar imagen final: Archivo > Exportar > Exportar como > PNG o JPG <br>
+
+    </div>
+  </div>
+
+    <div class="image-row">
+  <img src="https://github.com/Ashle2202/Portafolio-de-Ashle-C-ceres/blob/main/Portafolio/Exposicion%20Mishelle.jpg?raw=true" alt="Imagen 2" >
+    <div class="texto-dos-columnas">
+      🎨 Cómo hacer doble exposición en Photoshop <br><br>
+1. Prepara las imágenes <br>
+Elige dos fotos para combinar: un retrato y una textura o paisaje <br><br>
+
+2. Abre las imágenes en Photoshop <br>
+Ve a Archivo > Abrir y carga ambas fotos <br><br>
+
+3. Coloca la segunda imagen encima de la primera <br>
+Selecciona la segunda imagen, presiona Ctrl + A (seleccionar todo) <br>
+Luego Ctrl + C (copiar) <br>
+Ve a la primera imagen y presiona Ctrl + V (pegar) <br><br>
+
+4. Ajusta tamaño y posición <br>
+Selecciona la capa de la segunda imagen <br>
+Presiona Ctrl + T para transformar <br>
+Escala y mueve hasta que te guste <br><br>
+
+5. Cambia el modo de fusión de la capa superior <br>
+En el panel capas, cambia el modo de “Normal” a: <br><br>
+
+Trama (Screen) <br>
+
+Aclarar (Lighten) <br>
+
+Superponer (Overlay) <br> <br>
+
+6. Usa máscara de capa para mejorar la mezcla <br>
+Selecciona la capa superior <br>
+Haz clic en Añadir máscara de capa (icono cuadrado con círculo) <br>
+Con pincel negro suave, pinta las zonas que quieras ocultar <br>
+Pinta con blanco para revelar partes <br><br>
+
+7. Ajusta niveles, brillo y contraste (opcional) <br>
+Ve a Imagen > Ajustes > Niveles o Curvas para mejorar contraste <br>
+Ajusta brillo y saturación si quieres <br><br>
+
+8. Guarda tu trabajo <br>
+Archivo > Guardar como > PSD para seguir editando <br>
+Archivo > Exportar > Exportar como > PNG o JPG para compartir <br><br>
+    </div>
+  </div>
+
+    <div class="image-row">
+    <img src="https://github.com/Ashle2202/Portafolio-de-Ashle-C-ceres/blob/main/Portafolio/Exposicion%20Tavo.jpg?raw=true" alt="Imagen 3">
+    <div class="texto-dos-columnas">
+     
+🥤 Cómo hacer el efecto de una muchacha dentro de un vaso de vidrio en Photoshop <br> <br>
+
+1. Abre las imágenes <br>
+Abre la foto de la muchacha y la imagen del vaso de vidrio en Photoshop <br> <br>
+
+2. Selecciona y recorta a la muchacha <br>
+Usa la herramienta Selección rápida (W) o la herramienta Pluma (P) para recortar a la muchacha <br>
+Copia la selección (Ctrl + C) <br> <br>
+
+3. Pega la muchacha dentro del vaso <br>
+Ve a la imagen del vaso <br>
+Pega la muchacha (Ctrl + V) como nueva capa <br> <br>
+
+4. Ajusta tamaño y posición <br>
+Selecciona la capa de la muchacha <br>
+Presiona Ctrl + T para transformar <br>
+Escala y mueve la muchacha para que parezca que está dentro del vaso <br> <br>
+
+5. Cambia la opacidad <br>
+Reduce la opacidad de la capa de la muchacha a alrededor del 70% para simular el vidrio transparente <br> <br>
+
+6. Añade máscara de capa a la muchacha <br>
+Haz clic en Añadir máscara de capa <br>
+Con un pincel suave y negro, pinta para ocultar las partes de la muchacha que deberían estar “dentro” o tapadas por el vidrio o el borde del vaso <br> <br>
+
+7. Añade reflejos y sombras para realismo <br>
+Crea una nueva capa <br>
+Usa pincel blanco con baja opacidad para pintar reflejos suaves en el vaso <br>
+Usa pincel negro con baja opacidad para sombras dentro del vaso <br> <br>
+
+8. Ajusta brillo y contraste <br>
+Selecciona la capa de la muchacha y ve a Imagen > Ajustes > Brillo/Contraste para que combine mejor con el vaso <br> <br>
+
+9. Guarda tu trabajo <br>
+Archivo > Guardar como > PSD para seguir editando <br>
+Archivo > Exportar > Exportar como > PNG o JPG para compartir <br>
+    </div>
+  </div>
+
+    <div class="image-row">
+    <img src="https://github.com/Ashle2202/Portafolio-de-Ashle-C-ceres/blob/main/Portafolio/Exposicion%20Dany.png?raw=true" alt="Imagen 4">
+    <div class="texto-dos-columnas">
+
+🏷️ Cómo hacer una etiqueta realista sobre un objeto en Photoshop (con profundidad) <br><br>
+
+1. Coloca el logo o etiqueta <br>
+Abre tu fondo (cartón, tela, etc.) <br>
+Pega el logo como nueva capa <br><br>
+
+2. Ajusta el tamaño y posición <br>
+Presiona Ctrl + T para mover y escalar <br><br>
+
+3. Rasteriza si es necesario <br>
+Clic derecho > Rasterizar capa (si no puedes aplicar efectos) <br><br>
+
+4. Agrega efectos para realismo <br>
+Clic derecho > Opciones de fusión <br><br>
+
+🔸 Sombra paralela <br>
+Distancia: 2–5 px / Tamaño: 5–10 px / Opacidad: 40–60% <br><br>
+
+🔸 Bisel y relieve <br>
+Tamaño: 2–4 px / Ángulo: 120° / Técnica: Suave <br><br>
+
+🔸 Textura (opcional) <br>
+Actívala dentro de Bisel y relieve para simular cartón o tela <br><br>
+
+5. Modo de fusión y opacidad <br>
+Usa Multiplicar, Superponer o Luz suave según el fondo <br>
+Reduce opacidad si quieres que se integre mejor <br><br>
+
+6. Sombra manual (opcional) <br>
+Nueva capa debajo > pincel negro suave para sombra realista <br><br>
+
+7. Guarda el diseño <br>
+Guardar como PSD o Exportar como PNG/JPG <br><br>
+
+✅ ¡Listo! Tu etiqueta se verá pegada y con volumen ✨
+    </div>
+  </div>
+
+    <div class="image-row">
+    <img src="https://github.com/Ashle2202/Portafolio-de-Ashle-C-ceres/blob/main/Portafolio/Exposicion%20Ale.jpg?raw=true" alt="Imagen 5">
+    <div class="texto-dos-columnas">
+🧼 Cómo eliminar el ruido de una imagen en Photoshop <br><br>
+
+1. Abre la imagen con ruido <br>
+Ve a Archivo > Abrir y selecciona tu foto <br><br>
+
+2. Duplica la capa <br>
+Clic derecho en la capa > Duplicar capa <br>
+Trabaja sobre la copia para no dañar la original <br><br>
+
+3. Aplica el filtro de reducción de ruido <br>
+Ve a Filtro > Ruido > Reducir ruido <br><br>
+
+4. Ajusta los valores <br>
+🔸 Fuerza: 5–10 <br>
+🔸 Preservar detalles: 30–50% <br>
+🔸 Reducir ruido de color: 50% o más <br>
+🔸 Enfocar detalles: según sea necesario <br><br>
+
+5. (Opcional) Aplica desenfoque de superficie <br>
+Filtro > Desenfocar > Desenfoque de superficie <br>
+Radio: 3–6 px / Umbral: 10–20 px <br><br>
+
+6. Guarda tu imagen <br>
+Archivo > Exportar > Exportar como PNG o JPG <br><br>
+    </div>
+  </div>
+
+  <div class="image-row">
+    <img src="https://github.com/Ashle2202/Portafolio-de-Ashle-C-ceres/blob/main/Portafolio/Exposicion%20Martina.jpg?raw=true" alt="Imagen 6">
+    <div class="texto-dos-columnas">
+🖼️ Cómo restaurar una foto vieja en Photoshop <br><br>
+
+1. Abre la foto escaneada <br>
+Archivo > Abrir > elige la imagen antigua <br><br>
+
+2. Duplica la capa <br>
+Clic derecho > Duplicar capa (para no dañar la original) <br><br>
+
+3. Ajusta brillo y contraste <br>
+Imagen > Ajustes > Brillo/Contraste <br>
+Mejora los tonos apagados o muy oscuros <br><br>
+
+4. Elimina rayones y manchas <br>
+Usa el Pincel corrector puntual (J) o la herramienta Parche <br>
+Pinta sobre las áreas dañadas <br><br>
+
+5. Usa el Tampón de clonar (S) <br>
+Alt + clic en zona limpia, luego pinta sobre el daño <br>
+Ideal para zonas más grandes o detalles faltantes <br><br>
+
+6. Corrige color (si es a color) <br>
+Imagen > Ajustes > Tono/Saturación o Balance de color <br><br>
+
+7. Guarda la imagen restaurada <br>
+Archivo > Exportar > Exportar como JPG o PNG <br><br>
+
+    </div>
+  </div>
+
+  <div class="image-row">
+    <img src="https://github.com/Ashle2202/Portafolio-de-Ashle-C-ceres/blob/main/Portafolio/Exposicion%20Alexander.jpg?raw=true" alt="Imagen 7">
+    <div class="texto-dos-columnas">
+
+💧 Cómo hacer un efecto de vidrio mojado en Photoshop <br><br>
+
+1. Abre la imagen de fondo <br>
+Archivo > Abrir > selecciona la imagen que irá “detrás del vidrio” (como un paisaje, retrato, etc.) <br><br>
+
+2. Crea una nueva capa para el vidrio <br>
+Capa > Nueva > Capa... (o Shift + Ctrl + N) <br>
+Rellénala con color blanco o gris muy claro <br>
+Baja la opacidad al 10–20% para simular transparencia <br><br>
+
+3. Agrega desenfoque para simular la distorsión del vidrio <br>
+Filtro > Desenfocar > Desenfoque gaussiano (Blur > Gaussian Blur) <br>
+Radio: entre 2–6 px, según qué tan borroso quieras que se vea <br><br>
+
+4. Crea las gotas de agua <br>
+Usa la herramienta Pincel (B) con forma redonda y dureza baja <br>
+Coloca gotas pequeñas en una nueva capa <br>
+Aplica: Clic derecho > Opciones de fusión > Bisel y relieve (Bevel & Emboss) para que parezcan en 3D <br>
+También puedes bajar la opacidad o cambiar el modo de fusión a “Luz suave” o “Superponer” <br><br>
+
+5. Agrega reflejos o brillo en las gotas (opcional) <br>
+Con un pincel blanco muy pequeño, pinta un puntito en la parte superior de algunas gotas <br>
+Esto simula el reflejo de la luz y las hace más reales <br><br>
+
+6. Textura de vidrio mojado (opcional) <br>
+Puedes descargar una imagen de vidrio mojado (con gotas reales) <br>
+Colócala encima > cambia el modo de fusión a “Luz suave” o “Superponer” <br>
+Usa una máscara de capa para borrar partes que no necesites <br><br>
+
+7. Guarda el diseño <br>
+Archivo > Guardar como > PSD para seguir editando <br>
+Archivo > Exportar > Exportar como > PNG o JPG para usar el resultado final <br><br>
+
+    </div>
+  </div>
+
+</div>
+
+        </section>
+
+        <footer>
+            &copy; 2025 Julieth. Todos los derechos reservados.
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('toggle-button').addEventListener('click', function () {
+            var hiddenInfo = document.getElementById('hidden-info');
+            if (hiddenInfo.style.display === 'none' || hiddenInfo.style.display === '') {
+                hiddenInfo.style.display = 'grid';
+            } else {
+                hiddenInfo.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
